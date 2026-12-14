@@ -1,0 +1,11 @@
+project: savantenvs/fprime
+target: fuzz_tcdeframer
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_tcdeframer/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_tcdeframer
+    libfuzzer: true
+    timeout: 5

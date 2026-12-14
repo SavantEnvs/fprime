@@ -1,0 +1,11 @@
+project: savantenvs/fprime
+target: fuzz_dpcatalog
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_dpcatalog/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_dpcatalog
+    libfuzzer: true
+    timeout: 5

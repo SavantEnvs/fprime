@@ -1,0 +1,11 @@
+project: savantenvs/fprime
+target: fuzz_cmdsequencer_fprime
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_cmdsequencer_fprime/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_cmdsequencer_fprime
+    libfuzzer: true
+    timeout: 5

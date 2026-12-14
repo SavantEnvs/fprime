@@ -1,0 +1,11 @@
+project: savantenvs/fprime
+target: fuzz_cmddispatcher
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_cmddispatcher/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_cmddispatcher
+    libfuzzer: true
+    timeout: 5

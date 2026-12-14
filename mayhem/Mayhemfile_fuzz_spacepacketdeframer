@@ -1,0 +1,11 @@
+project: savantenvs/fprime
+target: fuzz_spacepacketdeframer
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_spacepacketdeframer/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_spacepacketdeframer
+    libfuzzer: true
+    timeout: 5

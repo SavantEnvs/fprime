@@ -1,0 +1,11 @@
+project: savantenvs/fprime
+target: fuzz_fileuplink
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_fileuplink/testsuite
+
+cmds:
+  - cmd: /mayhem/fuzz_fileuplink
+    libfuzzer: true
+    timeout: 5
